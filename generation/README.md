@@ -18,6 +18,8 @@ python -m bach.generate --song songs/rooftop.json --out runs/roof --open-form --
 
 The download tool retrieves the final composer from [WtxwNs/BACH on Hugging Face](https://huggingface.co/WtxwNs/BACH) and checks its [SHA-256](checkpoints.json). The 1.92 GB file includes the model configuration. For CPU scoring, replace `--fast` with `--device cpu --candidates 8 --guidance 1`. The output is in `runs/roof/song/`. Choose a new `--out` directory each time.
 
+If a proxy strips Hub metadata, install `aria2c` and run `python tools/fetch_bach.py --direct` for a resumable HTTPS download. You can also save [model.safetensors](https://huggingface.co/WtxwNs/BACH/resolve/main/model.safetensors) to `models/BACH/` in your browser and run `python tools/fetch_bach.py` to verify the local file.
+
 ## Render a complete song
 
 For Linux with an NVIDIA GPU, install the audio dependencies in the same Python environment. The example uses the system FluidR3 GM soundfont. Other soundfonts can be selected with `--soundfont path/to/file.sf2`.
