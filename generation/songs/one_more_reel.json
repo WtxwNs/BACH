@@ -1,0 +1,63 @@
+{
+  "title": "One More Reel",
+  "style": "English, cinematic indie folk rock, tender clear male lead, intimate close-miked verses, bright picked acoustic guitar, felt piano, bass guitar, dry live drums, soaring melodic singalong chorus with warm harmony vocals, restrained strings in the final chorus, nostalgic, 94 BPM, 4/4, G major, natural dynamic studio recording",
+  "genre": "folk",
+  "bpm": 94,
+  "tonic": "G",
+  "minor": false,
+  "sections": [
+    {"label": "intro", "bars": 4},
+    {"label": "verse", "lines": [
+      "You wrote the times in yellow chalk",
+      "I sold the seats and swept the hall",
+      "At closing time you'd let me watch",
+      "The last ten minutes of them all"
+    ]},
+    {"label": "pre-chorus", "lines": [
+      "There's a truck outside for all the chairs",
+      "And I can hear you from upstairs"
+    ]},
+    {"label": "chorus", "lines": [
+      "Let it roll, let it roll",
+      "Let the dust dance in the light",
+      "For the price of one more reel",
+      "We could stay here all night",
+      "Till the credits fade to blue",
+      "I get one more night with you"
+    ]},
+    {"label": "verse", "lines": [
+      "The back row leans a little left",
+      "The velvet barely holds a seam",
+      "I stand up where you used to stand",
+      "And put my hand into the beam"
+    ]},
+    {"label": "pre-chorus", "lines": [
+      "There's a truck outside for all the chairs",
+      "And I can hear you from upstairs"
+    ]},
+    {"label": "chorus", "lines": [
+      "Let it roll, let it roll",
+      "Let the dust dance in the light",
+      "For the price of one more reel",
+      "We could stay here all night",
+      "Till the credits fade to blue",
+      "I get one more night with you"
+    ]},
+    {"label": "interlude", "bars": 4},
+    {"label": "bridge", "lines": [
+      "I saved the letters from the sign",
+      "They're on my kitchen table now",
+      "I spelled your name, I had to turn",
+      "The seven upside down"
+    ]},
+    {"label": "chorus", "lines": [
+      "Let it roll, let it roll",
+      "Let the dust dance in the light",
+      "For the price of one more reel",
+      "We could stay here all night",
+      "Till the credits fade to blue",
+      "I get one more night with you"
+    ]},
+    {"label": "outro", "bars": 4}
+  ]
+}

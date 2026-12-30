@@ -1,0 +1,1701 @@
+{
+  "checkpoint": "runs\\phrases\\model\\epoch_04.pt",
+  "settings": {
+    "candidates": 128,
+    "seed": 7341,
+    "guidance": 1.14,
+    "temperature": 1.12,
+    "top_p": 0.93,
+    "repetition_penalty": 1.1,
+    "melodic_weight": 0.7,
+    "reprise": true,
+    "counterpoint": true,
+    "predict_boundary": true,
+    "joint_characters": true,
+    "open_form": true,
+    "fast": true
+  },
+  "seconds": 7.168055400019512,
+  "patches": 126,
+  "measures": 92,
+  "bars": [
+    {
+      "section": 0,
+      "bar": 0,
+      "joint_logp": -13.643049240112305,
+      "rank": -14.266861839294434,
+      "unique": 92,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"z8c2B2G2G2|",
+      "before": {
+        "end_logp": -14.761935234069824,
+        "continue_logp": -0.00012743055413011461,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 1,
+      "joint_logp": -7.7597808837890625,
+      "rank": -7.220211019515991,
+      "unique": 128,
+      "distinct_chords": 10,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"c2G2c2G2B2c2B2c2|",
+      "before": {
+        "end_logp": -12.191839218139648,
+        "continue_logp": -0.0001493636518716812,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 2,
+      "joint_logp": -7.506338119506836,
+      "rank": -5.33980204990932,
+      "unique": 128,
+      "distinct_chords": 9,
+      "vocal": "z16|",
+      "accompaniment": "\"G\"z2G2B2G2B2G2c2d2|",
+      "before": {
+        "end_logp": -11.106555938720703,
+        "continue_logp": -0.00029858879861421883,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 3,
+      "joint_logp": -6.6678080558776855,
+      "rank": -5.232723789215088,
+      "unique": 127,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"Am7\"A2G2c2G2B2c2d2c2|",
+      "before": {
+        "end_logp": -10.373095512390137,
+        "continue_logp": -0.0010470199631527066,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 4,
+      "joint_logp": -13.327308654785156,
+      "rank": -8.135297584533692,
+      "unique": 118,
+      "distinct_chords": 9,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"c2B2G2E2F2G2c2d2|",
+      "before": {
+        "end_logp": -8.759021759033203,
+        "continue_logp": -0.0007249591872096062,
+        "can_end": true
+      }
+    },
+    {
+      "section": 0,
+      "bar": 5,
+      "joint_logp": -6.390080451965332,
+      "rank": -5.00108829498291,
+      "unique": 127,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"c2G2c2G2B2c2d2c2|",
+      "before": {
+        "end_logp": -3.121401309967041,
+        "continue_logp": -0.05834608152508736,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 6,
+      "joint_logp": -6.354137897491455,
+      "rank": -5.303701340811593,
+      "unique": 128,
+      "distinct_chords": 6,
+      "vocal": "z16|",
+      "accompaniment": "\"G\"z2G2B2G2B2G2B2c2|",
+      "before": {
+        "end_logp": -9.102202415466309,
+        "continue_logp": -0.0015863751759752631,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 7,
+      "joint_logp": -8.779448509216309,
+      "rank": -5.551579322814941,
+      "unique": 127,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"Am7\"A2G2B2c2G2B2d2c2|",
+      "before": {
+        "end_logp": -7.674968719482422,
+        "continue_logp": -0.004430142696946859,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 8,
+      "joint_logp": -8.292926788330078,
+      "rank": -6.589511833190918,
+      "unique": 126,
+      "distinct_chords": 5,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"c2G2B2c2B2G2c2d2|",
+      "before": {
+        "end_logp": -5.901808261871338,
+        "continue_logp": -0.00461043044924736,
+        "can_end": true
+      }
+    },
+    {
+      "section": 0,
+      "bar": 9,
+      "joint_logp": -12.046263694763184,
+      "rank": -8.044319496154785,
+      "unique": 128,
+      "distinct_chords": 8,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"c2B2c2G2B2e2B2c2|",
+      "before": {
+        "end_logp": -1.7226117849349976,
+        "continue_logp": -0.21266503632068634,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 10,
+      "joint_logp": -9.481016159057617,
+      "rank": -5.524591598510742,
+      "unique": 123,
+      "distinct_chords": 5,
+      "vocal": "z16|",
+      "accompaniment": "\"G\"B2G2c2G2B2G2B2d2|",
+      "before": {
+        "end_logp": -4.665412902832031,
+        "continue_logp": -0.014107076451182365,
+        "can_end": false
+      }
+    },
+    {
+      "section": 0,
+      "bar": 11,
+      "joint_logp": -7.652828216552734,
+      "rank": -6.90591064453125,
+      "unique": 128,
+      "distinct_chords": 9,
+      "vocal": "z16|",
+      "accompaniment": "\"Am7\"c2G2B2c2B2B2d2c2|",
+      "before": {
+        "end_logp": -2.5775744915008545,
+        "continue_logp": -0.08949947357177734,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -4.537374019622803,
+        "continue_logp": -0.014670886099338531,
+        "choices": [
+          {
+            "bars": 4,
+            "end_logp": -8.759021759033203,
+            "continue_logp": -0.0007249591872096062,
+            "rank": -8.758453939541063,
+            "penalty": 0.0,
+            "prefix": -0.00015713969506921457
+          },
+          {
+            "bars": 8,
+            "end_logp": -5.901808261871338,
+            "continue_logp": -0.00461043044924736,
+            "rank": -5.900098336616824,
+            "penalty": 0.0,
+            "prefix": -0.002900505194733471
+          },
+          {
+            "bars": 12,
+            "end_logp": -4.537374019622803,
+            "continue_logp": -0.014670886099338531,
+            "rank": -5.4364047253289955,
+            "penalty": -0.9,
+            "prefix": -0.013701591805531039
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 1,
+      "bar": 0,
+      "joint_logp": -5.818825721740723,
+      "rank": -8.740350303649903,
+      "unique": 127,
+      "distinct_chords": 7,
+      "vocal": "z4G4G4E2G2|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -21.200748443603516,
+        "continue_logp": -0.1075778380036354,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 1,
+      "joint_logp": -12.566629409790039,
+      "rank": -11.880916610717774,
+      "unique": 128,
+      "distinct_chords": 5,
+      "vocal": "z2A4G4E2E2D2|",
+      "accompaniment": "\"G\"z8B4B4|",
+      "before": {
+        "end_logp": -31.168975830078125,
+        "continue_logp": -0.5069925785064697,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 2,
+      "joint_logp": -4.095481872558594,
+      "rank": -7.76910177230835,
+      "unique": 126,
+      "distinct_chords": 8,
+      "vocal": "z4G4G4E2E2|",
+      "accompaniment": "\"Am7\"z16|",
+      "before": {
+        "end_logp": -19.780376434326172,
+        "continue_logp": -0.16390836238861084,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 3,
+      "joint_logp": -9.602083206176758,
+      "rank": -8.97955909729004,
+      "unique": 128,
+      "distinct_chords": 8,
+      "vocal": "z2G4E4D4C2|",
+      "accompaniment": "\"F\"z8c3zc2A2|",
+      "before": {
+        "end_logp": -23.724519729614258,
+        "continue_logp": -0.07416283339262009,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 4,
+      "joint_logp": -7.5414299964904785,
+      "rank": -9.495214717864991,
+      "unique": 128,
+      "distinct_chords": 6,
+      "vocal": "z2G2G4G4E2G2|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -20.376773834228516,
+        "continue_logp": -0.08140596002340317,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 5,
+      "joint_logp": -8.193946838378906,
+      "rank": -6.583831691741944,
+      "unique": 128,
+      "distinct_chords": 5,
+      "vocal": "z2A4G4E2D4|",
+      "accompaniment": "\"G\"z8B4B4|",
+      "before": {
+        "end_logp": -26.452638626098633,
+        "continue_logp": -0.05030849575996399,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 6,
+      "joint_logp": -3.7583837509155273,
+      "rank": -6.785441589355469,
+      "unique": 103,
+      "distinct_chords": 7,
+      "vocal": "z4G4G4E2G2|",
+      "accompaniment": "\"Am7\"z16|",
+      "before": {
+        "end_logp": -19.65762710571289,
+        "continue_logp": -0.030320413410663605,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 7,
+      "joint_logp": -6.498156547546387,
+      "rank": -7.782372600555419,
+      "unique": 125,
+      "distinct_chords": 4,
+      "vocal": "z2G4E4D2C2E2|",
+      "accompaniment": "\"F\"z8c3zc2c2|",
+      "before": {
+        "end_logp": -27.229103088378906,
+        "continue_logp": -0.10555150359869003,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 8,
+      "joint_logp": -3.7996294498443604,
+      "rank": -6.298189735412597,
+      "unique": 126,
+      "distinct_chords": 11,
+      "vocal": "z2G4G4E4G2|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -16.778587341308594,
+        "continue_logp": -0.025158731266856194,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 9,
+      "joint_logp": -7.525590896606445,
+      "rank": -5.964980335235596,
+      "unique": 128,
+      "distinct_chords": 5,
+      "vocal": "z2A4G4E2D4|",
+      "accompaniment": "\"G\"z12B4|",
+      "before": {
+        "end_logp": -27.676666259765625,
+        "continue_logp": -0.08125053346157074,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 10,
+      "joint_logp": -3.5663845539093018,
+      "rank": -6.846384553909302,
+      "unique": 121,
+      "distinct_chords": 6,
+      "vocal": "z4G4G4E4|",
+      "accompaniment": "\"Am7\"z16|",
+      "before": {
+        "end_logp": -19.725025177001953,
+        "continue_logp": -0.09660228341817856,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 11,
+      "joint_logp": -9.210886001586914,
+      "rank": -6.825549825032553,
+      "unique": 127,
+      "distinct_chords": 6,
+      "vocal": "z2G4E4C4z2|",
+      "accompaniment": "\"F\"z8c4c4|",
+      "before": {
+        "end_logp": -22.884822845458984,
+        "continue_logp": -0.025029830634593964,
+        "can_end": false
+      }
+    },
+    {
+      "section": 1,
+      "bar": 12,
+      "joint_logp": -13.558445930480957,
+      "rank": -12.494725329081218,
+      "unique": 119,
+      "distinct_chords": 5,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"z4c4z2B2c2z2|",
+      "before": {
+        "end_logp": -2.7330567836761475,
+        "continue_logp": -0.07614433020353317,
+        "can_end": true
+      }
+    },
+    {
+      "section": 1,
+      "bar": 13,
+      "joint_logp": -6.377536296844482,
+      "rank": -7.081602255503338,
+      "unique": 119,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"c12B2c2|",
+      "before": {
+        "end_logp": -4.60693883895874,
+        "continue_logp": -0.013510217890143394,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.024470683187246323,
+        "continue_logp": -3.968782424926758,
+        "choices": [
+          {
+            "bars": 12,
+            "end_logp": -2.7330567836761475,
+            "continue_logp": -0.07614433020353317,
+            "rank": -2.724724850765189,
+            "penalty": 0.0,
+            "prefix": -0.06781239729257493
+          },
+          {
+            "bars": 14,
+            "end_logp": -0.024470683187246323,
+            "continue_logp": -3.968782424926758,
+            "rank": -1.8369918300400074,
+            "penalty": -1.75,
+            "prefix": -4.031303571779519
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 2,
+      "bar": 0,
+      "joint_logp": -6.559162139892578,
+      "rank": -9.613240585327148,
+      "unique": 128,
+      "distinct_chords": 9,
+      "vocal": "G4c4B4c4|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -17.541574478149414,
+        "continue_logp": -0.287149041891098,
+        "can_end": false
+      }
+    },
+    {
+      "section": 2,
+      "bar": 1,
+      "joint_logp": -9.751312255859375,
+      "rank": -7.377978922526043,
+      "unique": 128,
+      "distinct_chords": 9,
+      "vocal": "d4B4G4z4|",
+      "accompaniment": "\"G\"z12B4|",
+      "before": {
+        "end_logp": -22.739784240722656,
+        "continue_logp": -0.5209276676177979,
+        "can_end": false
+      }
+    },
+    {
+      "section": 2,
+      "bar": 2,
+      "joint_logp": -6.558994293212891,
+      "rank": -9.817889518737793,
+      "unique": 127,
+      "distinct_chords": 8,
+      "vocal": "z4c4c4A2G2|",
+      "accompaniment": "\"Am\"z16|",
+      "before": {
+        "end_logp": -19.911563873291016,
+        "continue_logp": -0.3033085763454437,
+        "can_end": false
+      }
+    },
+    {
+      "section": 2,
+      "bar": 3,
+      "joint_logp": -9.504079818725586,
+      "rank": -9.30245684305827,
+      "unique": 128,
+      "distinct_chords": 5,
+      "vocal": "z2c4B4c4z2|",
+      "accompaniment": "\"F\"z12c2A2|",
+      "before": {
+        "end_logp": -19.87638282775879,
+        "continue_logp": -0.5893800854682922,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.5658630728721619,
+        "continue_logp": -0.8918241858482361,
+        "choices": [
+          {
+            "bars": 4,
+            "end_logp": -0.5658630728721619,
+            "continue_logp": -0.8918241858482361,
+            "rank": -0.5433895702097141,
+            "penalty": 0.0,
+            "prefix": -0.8693506831857883
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 3,
+      "bar": 0,
+      "joint_logp": -12.150126457214355,
+      "rank": -10.495126457214356,
+      "unique": 125,
+      "distinct_chords": 6,
+      "vocal": "e4g4d4c4|",
+      "accompaniment": "\"C\"z12e4|",
+      "before": {
+        "end_logp": -16.520641326904297,
+        "continue_logp": -1.0426863431930542,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 1,
+      "joint_logp": -7.120553493499756,
+      "rank": -4.97032814025879,
+      "unique": 128,
+      "distinct_chords": 6,
+      "vocal": "z2B4B4z6|",
+      "accompaniment": "\"G\"z6d2d2d4d2|",
+      "before": {
+        "end_logp": -18.457700729370117,
+        "continue_logp": -0.16818714141845703,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 2,
+      "joint_logp": -3.8169190883636475,
+      "rank": -3.911320858001709,
+      "unique": 122,
+      "distinct_chords": 3,
+      "vocal": "c4e4c4A4|",
+      "accompaniment": "\"Am\"z16|",
+      "before": {
+        "end_logp": -16.479907989501953,
+        "continue_logp": -0.3414113223552704,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 3,
+      "joint_logp": -9.39828109741211,
+      "rank": -7.442669359842937,
+      "unique": 128,
+      "distinct_chords": 6,
+      "vocal": "z2c4B4c4z2|",
+      "accompaniment": "\"F\"z12e2f2|",
+      "before": {
+        "end_logp": -22.131195068359375,
+        "continue_logp": -0.09122655540704727,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 4,
+      "joint_logp": -8.776853561401367,
+      "rank": -10.650324050903318,
+      "unique": 117,
+      "distinct_chords": 5,
+      "vocal": "c4g2e4d4c2|",
+      "accompaniment": "\"C\"z12e4|",
+      "before": {
+        "end_logp": -15.998397827148438,
+        "continue_logp": -0.29616937041282654,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 5,
+      "joint_logp": -3.192664623260498,
+      "rank": -3.389519300460816,
+      "unique": 117,
+      "distinct_chords": 3,
+      "vocal": "z2B4B4z6|",
+      "accompaniment": "\"G\"z6d2d4d4|",
+      "before": {
+        "end_logp": -24.29334831237793,
+        "continue_logp": -0.0036425169091671705,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 6,
+      "joint_logp": -5.943927764892578,
+      "rank": -1.2433805974324534,
+      "unique": 96,
+      "distinct_chords": 3,
+      "vocal": "c4e4c4z4|",
+      "accompaniment": "\"Am\"z4A4A4c4|",
+      "before": {
+        "end_logp": -16.308828353881836,
+        "continue_logp": -0.0886484757065773,
+        "can_end": false
+      }
+    },
+    {
+      "section": 3,
+      "bar": 7,
+      "joint_logp": -6.712512969970703,
+      "rank": -12.851681976318357,
+      "unique": 125,
+      "distinct_chords": 5,
+      "vocal": "z2c4B4c2c4|",
+      "accompaniment": "\"F\"z12f2f2|",
+      "before": {
+        "end_logp": -18.923681259155273,
+        "continue_logp": -0.18663577735424042,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.29661765694618225,
+        "continue_logp": -1.4290865659713745,
+        "choices": [
+          {
+            "bars": 8,
+            "end_logp": -0.29661765694618225,
+            "continue_logp": -1.4290865659713745,
+            "rank": -0.2793247726163797,
+            "penalty": 0.0,
+            "prefix": -1.411793681641572
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 4,
+      "bar": 0,
+      "joint_logp": -0.45402443408966064,
+      "rank": -4.161736545562745,
+      "unique": 54,
+      "distinct_chords": 3,
+      "vocal": "z4G4G4E2G2|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -21.20757293701172,
+        "continue_logp": -0.009379795752465725,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 1,
+      "joint_logp": -6.518573760986328,
+      "rank": -4.507105159759522,
+      "unique": 120,
+      "distinct_chords": 5,
+      "vocal": "z2A4G4E2D4|",
+      "accompaniment": "\"G\"z8B4B4|",
+      "before": {
+        "end_logp": -28.793563842773438,
+        "continue_logp": -0.07870680838823318,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 2,
+      "joint_logp": -0.13611650466918945,
+      "rank": -4.279481772184372,
+      "unique": 37,
+      "distinct_chords": 4,
+      "vocal": "z4G4G4E2E2|",
+      "accompaniment": "\"Am7\"z16|",
+      "before": {
+        "end_logp": -24.623550415039062,
+        "continue_logp": -0.013147360645234585,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 3,
+      "joint_logp": -5.762806415557861,
+      "rank": -4.928956425984699,
+      "unique": 125,
+      "distinct_chords": 3,
+      "vocal": "z2G4E4D4z2|",
+      "accompaniment": "\"F\"z8c3zc2A2|",
+      "before": {
+        "end_logp": -27.066598892211914,
+        "continue_logp": -0.048571713268756866,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 4,
+      "joint_logp": -3.11108660697937,
+      "rank": -5.139304609298706,
+      "unique": 118,
+      "distinct_chords": 8,
+      "vocal": "z2G2G4G4E4|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -19.572097778320312,
+        "continue_logp": -0.02042688988149166,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 5,
+      "joint_logp": -3.3897030353546143,
+      "rank": -2.0289604377746584,
+      "unique": 97,
+      "distinct_chords": 4,
+      "vocal": "z2A4G4E2D4|",
+      "accompaniment": "\"G\"z8d4B4|",
+      "before": {
+        "end_logp": -31.046783447265625,
+        "continue_logp": -0.02981775626540184,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 6,
+      "joint_logp": -0.25620800256729126,
+      "rank": -3.81223004758358,
+      "unique": 37,
+      "distinct_chords": 1,
+      "vocal": "z4G4G4E2G2|",
+      "accompaniment": "\"Am7\"z16|",
+      "before": {
+        "end_logp": -23.304271697998047,
+        "continue_logp": -0.002387445652857423,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 7,
+      "joint_logp": -3.810288667678833,
+      "rank": -2.6759715112050384,
+      "unique": 108,
+      "distinct_chords": 3,
+      "vocal": "z2G4E4C4z2|",
+      "accompaniment": "\"F\"z8c3zc2c2|",
+      "before": {
+        "end_logp": -25.120880126953125,
+        "continue_logp": -0.03478868678212166,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 8,
+      "joint_logp": -3.118067502975464,
+      "rank": -6.2433288955688475,
+      "unique": 108,
+      "distinct_chords": 7,
+      "vocal": "z2G4E4G6|",
+      "accompaniment": "\"C\"z16|",
+      "before": {
+        "end_logp": -16.851337432861328,
+        "continue_logp": -0.0580950602889061,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 9,
+      "joint_logp": -7.497073173522949,
+      "rank": -7.01707317352295,
+      "unique": 126,
+      "distinct_chords": 4,
+      "vocal": "z2A4G4B6|",
+      "accompaniment": "\"G\"z12d4|",
+      "before": {
+        "end_logp": -27.162357330322266,
+        "continue_logp": -0.0638551115989685,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 10,
+      "joint_logp": -4.000785827636719,
+      "rank": -5.005785827636719,
+      "unique": 108,
+      "distinct_chords": 2,
+      "vocal": "G4G4G4E4|",
+      "accompaniment": "\"Am7\"z16|",
+      "before": {
+        "end_logp": -29.369239807128906,
+        "continue_logp": -0.0667746365070343,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 11,
+      "joint_logp": -3.799009323120117,
+      "rank": -4.563027935028076,
+      "unique": 118,
+      "distinct_chords": 5,
+      "vocal": "z2G4E4C2C4|",
+      "accompaniment": "\"F\"z8c4c4|",
+      "before": {
+        "end_logp": -25.09543228149414,
+        "continue_logp": -0.1668260544538498,
+        "can_end": false
+      }
+    },
+    {
+      "section": 4,
+      "bar": 12,
+      "joint_logp": -5.841439723968506,
+      "rank": -8.05614423751831,
+      "unique": 100,
+      "distinct_chords": 6,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"z4c4B2c4G2|",
+      "before": {
+        "end_logp": -4.204184055328369,
+        "continue_logp": -0.02930825762450695,
+        "can_end": true
+      }
+    },
+    {
+      "section": 4,
+      "bar": 13,
+      "joint_logp": -4.315413951873779,
+      "rank": -4.909613367716473,
+      "unique": 101,
+      "distinct_chords": 8,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"c12B2c2|",
+      "before": {
+        "end_logp": -4.965605735778809,
+        "continue_logp": -0.012081719003617764,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -1.3764179944992065,
+        "continue_logp": -0.32267794013023376,
+        "choices": [
+          {
+            "bars": 12,
+            "end_logp": -4.204184055328369,
+            "continue_logp": -0.02930825762450695,
+            "rank": -4.190135869678513,
+            "penalty": 0.0,
+            "prefix": -0.015260071974650603
+          },
+          {
+            "bars": 14,
+            "end_logp": -1.3764179944992065,
+            "continue_logp": -0.32267794013023376,
+            "rank": -3.118090432224498,
+            "penalty": -1.75,
+            "prefix": -0.31435037785552544
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 5,
+      "bar": 0,
+      "reprise_from": 27,
+      "before": {
+        "end_logp": -17.613534927368164,
+        "continue_logp": -0.5449805855751038,
+        "can_end": false
+      }
+    },
+    {
+      "section": 5,
+      "bar": 1,
+      "reprise_from": 28,
+      "before": {
+        "end_logp": -43.73857879638672,
+        "continue_logp": -0.008062001317739487,
+        "can_end": false
+      }
+    },
+    {
+      "section": 5,
+      "bar": 2,
+      "reprise_from": 29,
+      "before": {
+        "end_logp": -22.942840576171875,
+        "continue_logp": -0.0011584183666855097,
+        "can_end": false
+      }
+    },
+    {
+      "section": 5,
+      "bar": 3,
+      "reprise_from": 30,
+      "before": {
+        "end_logp": -27.91411018371582,
+        "continue_logp": -0.010051075369119644,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.1839846670627594,
+        "continue_logp": -1.9101572036743164,
+        "choices": [
+          {
+            "bars": 4,
+            "end_logp": -0.1839846670627594,
+            "continue_logp": -1.9101572036743164,
+            "rank": -0.16378774502257526,
+            "penalty": 0.0,
+            "prefix": -1.8899602816341323
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 6,
+      "bar": 0,
+      "reprise_from": 31,
+      "before": {
+        "end_logp": -21.137380599975586,
+        "continue_logp": -0.03497061878442764,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 1,
+      "reprise_from": 32,
+      "before": {
+        "end_logp": -29.57752227783203,
+        "continue_logp": -0.00026056694332510233,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 2,
+      "reprise_from": 33,
+      "before": {
+        "end_logp": -27.706104278564453,
+        "continue_logp": -0.00038918040809221566,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 3,
+      "reprise_from": 34,
+      "before": {
+        "end_logp": -29.800621032714844,
+        "continue_logp": -0.0006001647561788559,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 4,
+      "reprise_from": 35,
+      "before": {
+        "end_logp": -18.518192291259766,
+        "continue_logp": -0.24241741001605988,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 5,
+      "reprise_from": 36,
+      "before": {
+        "end_logp": -25.32183265686035,
+        "continue_logp": -0.0007881661877036095,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 6,
+      "reprise_from": 37,
+      "before": {
+        "end_logp": -20.151363372802734,
+        "continue_logp": -0.12170710414648056,
+        "can_end": false
+      }
+    },
+    {
+      "section": 6,
+      "bar": 7,
+      "reprise_from": 38,
+      "before": {
+        "end_logp": -29.176881790161133,
+        "continue_logp": -0.00030931035871617496,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -1.4243229627609253,
+        "continue_logp": -0.30364495515823364,
+        "choices": [
+          {
+            "bars": 8,
+            "end_logp": -1.4243229627609253,
+            "continue_logp": -0.30364495515823364,
+            "rank": -1.4028891287194645,
+            "penalty": 0.0,
+            "prefix": -0.2822111211167728
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 7,
+      "bar": 0,
+      "joint_logp": -9.562931060791016,
+      "rank": -6.519297885894775,
+      "unique": 128,
+      "distinct_chords": 4,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"c2G2c2G2c2G2B2G2|",
+      "before": {
+        "end_logp": -4.381577491760254,
+        "continue_logp": -0.01992826536297798,
+        "can_end": false
+      }
+    },
+    {
+      "section": 7,
+      "bar": 1,
+      "joint_logp": -8.97237777709961,
+      "rank": -6.534226169586182,
+      "unique": 128,
+      "distinct_chords": 5,
+      "vocal": "z16|",
+      "accompaniment": "\"G\"B2G2B2d2B2c2B2c2|",
+      "before": {
+        "end_logp": -10.235928535461426,
+        "continue_logp": -0.00048081649583764374,
+        "can_end": false
+      }
+    },
+    {
+      "section": 7,
+      "bar": 2,
+      "joint_logp": -8.264507293701172,
+      "rank": -4.595320224761963,
+      "unique": 128,
+      "distinct_chords": 6,
+      "vocal": "z16|",
+      "accompaniment": "\"Am7\"A2c2G2B2c2B2c2G2|",
+      "before": {
+        "end_logp": -8.110315322875977,
+        "continue_logp": -0.007513748947530985,
+        "can_end": false
+      }
+    },
+    {
+      "section": 7,
+      "bar": 3,
+      "joint_logp": -7.922455787658691,
+      "rank": -7.921042366027832,
+      "unique": 126,
+      "distinct_chords": 5,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"F2G2c2G2G2B2c2c2|",
+      "before": {
+        "end_logp": -12.381645202636719,
+        "continue_logp": -0.00033803252154029906,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.7437941431999207,
+        "continue_logp": -0.6784688234329224,
+        "choices": [
+          {
+            "bars": 4,
+            "end_logp": -0.7437941431999207,
+            "continue_logp": -0.6784688234329224,
+            "rank": -0.7263431702984569,
+            "penalty": 0.0,
+            "prefix": -0.6610178505314586
+          },
+          {
+            "bars": 8,
+            "end_logp": -0.13372935354709625,
+            "continue_logp": -2.225320339202881,
+            "rank": -0.777458214377292,
+            "penalty": 0.0,
+            "prefix": -2.8690492000330767
+          }
+        ],
+        "lookahead": [
+          {
+            "vocal": [],
+            "instrumental": [
+              [
+                0,
+                72,
+                2
+              ],
+              [
+                2,
+                67,
+                2
+              ],
+              [
+                4,
+                72,
+                2
+              ],
+              [
+                6,
+                67,
+                2
+              ],
+              [
+                8,
+                71,
+                2
+              ],
+              [
+                10,
+                72,
+                2
+              ],
+              [
+                12,
+                67,
+                2
+              ],
+              [
+                14,
+                72,
+                2
+              ]
+            ],
+            "chord": 0
+          },
+          {
+            "vocal": [],
+            "instrumental": [
+              [
+                0,
+                71,
+                2
+              ],
+              [
+                2,
+                67,
+                2
+              ],
+              [
+                4,
+                72,
+                2
+              ],
+              [
+                6,
+                71,
+                2
+              ],
+              [
+                8,
+                67,
+                2
+              ],
+              [
+                10,
+                71,
+                2
+              ],
+              [
+                12,
+                67,
+                2
+              ],
+              [
+                14,
+                71,
+                2
+              ]
+            ],
+            "chord": 4
+          },
+          {
+            "vocal": [],
+            "instrumental": [
+              [
+                0,
+                69,
+                2
+              ],
+              [
+                2,
+                67,
+                2
+              ],
+              [
+                4,
+                72,
+                2
+              ],
+              [
+                6,
+                71,
+                2
+              ],
+              [
+                8,
+                67,
+                2
+              ],
+              [
+                10,
+                71,
+                2
+              ],
+              [
+                12,
+                67,
+                2
+              ],
+              [
+                14,
+                72,
+                2
+              ]
+            ],
+            "chord": 12
+          },
+          {
+            "vocal": [],
+            "instrumental": [
+              [
+                0,
+                65,
+                2
+              ],
+              [
+                2,
+                67,
+                2
+              ],
+              [
+                4,
+                72,
+                2
+              ],
+              [
+                6,
+                67,
+                2
+              ],
+              [
+                8,
+                71,
+                2
+              ],
+              [
+                10,
+                72,
+                2
+              ],
+              [
+                12,
+                71,
+                2
+              ],
+              [
+                14,
+                72,
+                2
+              ]
+            ],
+            "chord": 3
+          }
+        ]
+      }
+    },
+    {
+      "section": 8,
+      "bar": 0,
+      "joint_logp": -14.83381462097168,
+      "rank": -11.527182861328125,
+      "unique": 128,
+      "distinct_chords": 12,
+      "vocal": "z2c2c4c4B2c2|",
+      "accompaniment": "\"F\"A8A4A4|",
+      "before": {
+        "end_logp": -18.2866268157959,
+        "continue_logp": -0.9300717115402222,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 1,
+      "joint_logp": -7.778949737548828,
+      "rank": -3.1030276616414376,
+      "unique": 127,
+      "distinct_chords": 11,
+      "vocal": "d4B4G4z4|",
+      "accompaniment": "\"G\"z8B4B2d2|",
+      "before": {
+        "end_logp": -26.017078399658203,
+        "continue_logp": -0.9777587056159973,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 2,
+      "joint_logp": -9.837661743164062,
+      "rank": -10.187771728515626,
+      "unique": 128,
+      "distinct_chords": 8,
+      "vocal": "c4d4e4e2d2|",
+      "accompaniment": "\"Am\"z16|",
+      "before": {
+        "end_logp": -20.18000602722168,
+        "continue_logp": -1.0536916255950928,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 3,
+      "joint_logp": -9.951159477233887,
+      "rank": -8.057346216837566,
+      "unique": 128,
+      "distinct_chords": 11,
+      "vocal": "z2c4B4A4z2|",
+      "accompaniment": "\"Am\"z12e2c2|",
+      "before": {
+        "end_logp": -19.131431579589844,
+        "continue_logp": -0.6697990894317627,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 4,
+      "joint_logp": -7.473033905029297,
+      "rank": -6.933133201599121,
+      "unique": 128,
+      "distinct_chords": 9,
+      "vocal": "z2c4c6A2c2|",
+      "accompaniment": "\"F\"A16|",
+      "before": {
+        "end_logp": -18.577457427978516,
+        "continue_logp": -0.22808699309825897,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 5,
+      "joint_logp": -12.235902786254883,
+      "rank": -9.200902786254883,
+      "unique": 127,
+      "distinct_chords": 10,
+      "vocal": "d4B4G4B4|",
+      "accompaniment": "\"G\"z12g4|",
+      "before": {
+        "end_logp": -25.367509841918945,
+        "continue_logp": -0.8229464292526245,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 6,
+      "joint_logp": -9.348198890686035,
+      "rank": -6.230464172363281,
+      "unique": 128,
+      "distinct_chords": 8,
+      "vocal": "c6d4e4d2|",
+      "accompaniment": "\"Am\"z6c4z2c4|",
+      "before": {
+        "end_logp": -13.339550018310547,
+        "continue_logp": -0.8276941180229187,
+        "can_end": false
+      }
+    },
+    {
+      "section": 8,
+      "bar": 7,
+      "joint_logp": -10.399120330810547,
+      "rank": -8.685468559265138,
+      "unique": 127,
+      "distinct_chords": 8,
+      "vocal": "z2c6A4z4|",
+      "accompaniment": "\"Am\"z12c2c2|",
+      "before": {
+        "end_logp": -12.379088401794434,
+        "continue_logp": -0.11688867956399918,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.24269159138202667,
+        "continue_logp": -1.7321538925170898,
+        "choices": [
+          {
+            "bars": 8,
+            "end_logp": -0.24269159138202667,
+            "continue_logp": -1.7321538925170898,
+            "rank": -0.20334392254245742,
+            "penalty": 0.0,
+            "prefix": -1.6928062236775205
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 9,
+      "bar": 0,
+      "reprise_from": 31,
+      "before": {
+        "end_logp": -17.89530372619629,
+        "continue_logp": -0.07421378046274185,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 1,
+      "reprise_from": 32,
+      "before": {
+        "end_logp": -30.22643280029297,
+        "continue_logp": -0.00020633447275031358,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 2,
+      "reprise_from": 33,
+      "before": {
+        "end_logp": -26.891916275024414,
+        "continue_logp": -0.000534212973434478,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 3,
+      "reprise_from": 34,
+      "before": {
+        "end_logp": -29.119165420532227,
+        "continue_logp": -0.0008085183799266815,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 4,
+      "reprise_from": 35,
+      "before": {
+        "end_logp": -19.240079879760742,
+        "continue_logp": -0.13395583629608154,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 5,
+      "reprise_from": 36,
+      "before": {
+        "end_logp": -25.37798309326172,
+        "continue_logp": -0.0005958902765996754,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 6,
+      "reprise_from": 37,
+      "before": {
+        "end_logp": -19.177345275878906,
+        "continue_logp": -0.05423581600189209,
+        "can_end": false
+      }
+    },
+    {
+      "section": 9,
+      "bar": 7,
+      "reprise_from": 38,
+      "before": {
+        "end_logp": -27.384960174560547,
+        "continue_logp": -0.0005647885845974088,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.04183995723724365,
+        "continue_logp": -3.383310079574585,
+        "choices": [
+          {
+            "bars": 8,
+            "end_logp": -0.04183995723724365,
+            "continue_logp": -3.383310079574585,
+            "rank": -0.03477324100028817,
+            "penalty": 0.0,
+            "prefix": -3.3762433633376294
+          }
+        ],
+        "lookahead": []
+      }
+    },
+    {
+      "section": 10,
+      "bar": 0,
+      "joint_logp": -9.034080505371094,
+      "rank": -6.4412228393554685,
+      "unique": 126,
+      "distinct_chords": 6,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"c2G2c2G2B2d2c2G2|",
+      "before": {
+        "end_logp": -4.192814826965332,
+        "continue_logp": -0.021072102710604668,
+        "can_end": false
+      }
+    },
+    {
+      "section": 10,
+      "bar": 1,
+      "joint_logp": -7.730462551116943,
+      "rank": -5.433035383224487,
+      "unique": 126,
+      "distinct_chords": 3,
+      "vocal": "z16|",
+      "accompaniment": "\"G\"B2G2B2G2B2c2B2G2|",
+      "before": {
+        "end_logp": -11.318727493286133,
+        "continue_logp": -0.0004157387593295425,
+        "can_end": false
+      }
+    },
+    {
+      "section": 10,
+      "bar": 2,
+      "joint_logp": -8.953726768493652,
+      "rank": -5.744836711883545,
+      "unique": 128,
+      "distinct_chords": 4,
+      "vocal": "z16|",
+      "accompaniment": "\"Am\"A2c2G2B2G2c2B2c2|",
+      "before": {
+        "end_logp": -8.218090057373047,
+        "continue_logp": -0.005299506708979607,
+        "can_end": false
+      }
+    },
+    {
+      "section": 10,
+      "bar": 3,
+      "joint_logp": -9.436492919921875,
+      "rank": -18.348757095336914,
+      "unique": 127,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"F2G2c2G2F2G2F2F2|",
+      "before": {
+        "end_logp": -14.738241195678711,
+        "continue_logp": -0.00012170887930551544,
+        "can_end": false
+      }
+    },
+    {
+      "section": 10,
+      "bar": 4,
+      "joint_logp": -8.186381340026855,
+      "rank": -7.582618770599366,
+      "unique": 111,
+      "distinct_chords": 6,
+      "vocal": "z16|",
+      "accompaniment": "\"C\"C2G2c2G2B2B2c2G2|",
+      "before": {
+        "end_logp": -1.9090795516967773,
+        "continue_logp": -0.17595811188220978,
+        "can_end": true
+      }
+    },
+    {
+      "section": 10,
+      "bar": 5,
+      "joint_logp": -6.450135707855225,
+      "rank": -5.270003042221069,
+      "unique": 125,
+      "distinct_chords": 4,
+      "vocal": "z16|",
+      "accompaniment": "\"G\"B2G2B2G2B2G2B2G2|",
+      "before": {
+        "end_logp": -9.249927520751953,
+        "continue_logp": -0.0019099536584690213,
+        "can_end": false
+      }
+    },
+    {
+      "section": 10,
+      "bar": 6,
+      "joint_logp": -8.232161521911621,
+      "rank": -5.2518383979797365,
+      "unique": 127,
+      "distinct_chords": 7,
+      "vocal": "z16|",
+      "accompaniment": "\"Am\"A2G2c2G2B2G2B2c2|",
+      "before": {
+        "end_logp": -3.4475550651550293,
+        "continue_logp": -0.04329444468021393,
+        "can_end": false
+      }
+    },
+    {
+      "section": 10,
+      "bar": 7,
+      "joint_logp": -6.777029991149902,
+      "rank": -6.856057529449463,
+      "unique": 128,
+      "distinct_chords": 6,
+      "vocal": "z16|",
+      "accompaniment": "\"F\"F2G2c2G2B2G2c2G2|",
+      "before": {
+        "end_logp": -11.323050498962402,
+        "continue_logp": -0.0004380323807708919,
+        "can_end": false
+      },
+      "boundary": {
+        "end_logp": -0.45659583806991577,
+        "continue_logp": -1.077762246131897,
+        "choices": [
+          {
+            "bars": 4,
+            "end_logp": -1.9090795516967773,
+            "continue_logp": -0.17595811188220978,
+            "rank": -1.8958624512620315,
+            "penalty": 0.0,
+            "prefix": -0.16274101144746395
+          },
+          {
+            "bars": 8,
+            "end_logp": -0.45659583806991577,
+            "continue_logp": -1.077762246131897,
+            "rank": -0.5927799222671319,
+            "penalty": 0.0,
+            "prefix": -1.2139463303291131
+          }
+        ],
+        "lookahead": []
+      }
+    }
+  ]
+}

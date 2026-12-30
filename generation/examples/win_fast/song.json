@@ -1,0 +1,117 @@
+{
+  "title": "借我一把吉他",
+  "style": "Mandarin, alternative rock, live drum kit, overdriven guitar, wide chorus, bright and clear Mandarin female vocal, distorted guitars, catchy pop rock chorus, melodic bass, happy, electric guitar, distorted, bright female vocal, energetic, 122 BPM, 4/4, major key, clear pronunciation",
+  "genre": "rock",
+  "bpm": 122,
+  "tonic": "A",
+  "minor": false,
+  "sections": [
+    {
+      "label": "intro",
+      "lines": [],
+      "bars": 12,
+      "tail": 0
+    },
+    {
+      "label": "verse",
+      "lines": [
+        "黑板上的粉笔灰在飞",
+        "后排小胖在啃面包",
+        "灯泡突然掉进水桶里",
+        "班长举着手电筒转圈",
+        "有人喊着去抢奶茶",
+        "我们笑出声来"
+      ],
+      "bars": 0,
+      "tail": 2
+    },
+    {
+      "label": "pre-chorus",
+      "lines": [
+        "心跳快得像打鼓",
+        "谁说舞台不能亮"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "借我一把吉他",
+        "你弹我唱不退场",
+        "手电照亮了梦想",
+        "让全班一起唱吧"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "verse",
+      "lines": [
+        "主唱躲在角落发抖",
+        "手指缩成小小团",
+        "我偷偷递上一瓶水",
+        "他接住时打翻了",
+        "水洒在吉他上",
+        "大家笑得前仰后合"
+      ],
+      "bars": 0,
+      "tail": 2
+    },
+    {
+      "label": "pre-chorus",
+      "lines": [
+        "心跳快得像打鼓",
+        "谁说舞台不能亮"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "借我一把吉他",
+        "你弹我唱不退场",
+        "手电照亮了梦想",
+        "让全班一起唱吧"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "interlude",
+      "lines": [],
+      "bars": 4,
+      "tail": 0
+    },
+    {
+      "label": "bridge",
+      "lines": [
+        "其实我怕的不是台",
+        "是没人听见我声音",
+        "可你一直在我身后",
+        "像光一样温柔"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "借我一把吉他",
+        "你弹我唱不退场",
+        "手电照亮了梦想",
+        "让全班一起唱吧"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "outro",
+      "lines": [],
+      "bars": 8,
+      "tail": 0
+    }
+  ],
+  "word_phrasing": true
+}

@@ -1,0 +1,63 @@
+{
+  "title": "邮票上的海",
+  "style": "Mandarin Chinese, modern melodic Mandopop, luminous and wistful, clear expressive female lead with natural Mandarin diction, close warm upright piano and acoustic guitar opening, melodic electric bass, brushed drums building into a wide soaring pop chorus, soft strings, subtle backing harmonies, ocean air, 84 BPM, 4/4, D major, polished stereo production",
+  "genre": "ballad",
+  "bpm": 84,
+  "tonic": "D",
+  "minor": false,
+  "sections": [
+    {"label": "intro", "bars": 4},
+    {"label": "verse", "lines": [
+      "你说山那边的冬天",
+      "雪会没过绿色的信箱",
+      "我在十二月的海边",
+      "穿着短袖等船靠岸"
+    ]},
+    {"label": "pre-chorus", "lines": [
+      "风把信纸吹得好远",
+      "我追了整整一条街"
+    ]},
+    {"label": "chorus", "lines": [
+      "我把海寄给你",
+      "贴在右上角的蓝里",
+      "你把耳朵轻轻靠近",
+      "听一听潮汐",
+      "那一朵白色的浪花",
+      "是我在喊你的名字"
+    ]},
+    {"label": "verse", "lines": [
+      "你说雪停了的清早",
+      "有只麻雀站在信箱上",
+      "它歪着头看了好久",
+      "像在等一条小鱼游过"
+    ]},
+    {"label": "pre-chorus", "lines": [
+      "你在回信的最末尾",
+      "画了一双湿的球鞋"
+    ]},
+    {"label": "chorus", "lines": [
+      "我把海寄给你",
+      "贴在右上角的蓝里",
+      "你把耳朵轻轻靠近",
+      "听一听潮汐",
+      "那一朵白色的浪花",
+      "是我在喊你的名字"
+    ]},
+    {"label": "interlude", "bars": 4},
+    {"label": "bridge", "lines": [
+      "后来我们搬了几次家",
+      "那封信还夹在字典里",
+      "翻到想念那一页",
+      "指尖就有一点咸"
+    ]},
+    {"label": "chorus", "lines": [
+      "我把海寄给你",
+      "贴在右上角的蓝里",
+      "你把耳朵轻轻靠近",
+      "听一听潮汐",
+      "那一朵白色的浪花",
+      "是我在喊你的名字"
+    ]},
+    {"label": "outro", "bars": 4}
+  ]
+}

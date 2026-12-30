@@ -1,0 +1,16 @@
+{
+  "time": [
+    47082.268,
+    56485.0005
+  ],
+  "note_text": "<SP> One more chair <SP> For whoever whoever whoever walks in now <SP>",
+  "phoneme": "<SP> en_W-AH1-N en_M-AO1-R en_CH-EH1-R <SP> en_F-AO1-R en_HH-UW0 en_EH1 en_V-ER0 en_W-AO1-K-S en_IH0-N en_N-AW1 <SP>",
+  "duration": "0.120000000 0.882862000 1.472601000 2.352398000 0.589872000 0.589998000 0.589872000 0.293930500 0.293930500 0.584536000 0.882797000 0.589935500 0.160000000",
+  "note_pitch": "0 57 62 62 0 59 62 59 59 59 54 59 0",
+  "note_type": "1 2 2 2 1 2 2 2 2 2 2 2 1",
+  "source": "runs/concert/song_03/performance_stems/vocals.flac",
+  "title": "One More Chair",
+  "first_bar": 21,
+  "bar_count": 4,
+  "octave": -1
+}

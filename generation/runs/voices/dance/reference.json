@@ -1,0 +1,16 @@
+{
+  "time": [
+    28789.999,
+    37299.999
+  ],
+  "note_text": "<SP> Two left feet clumsy clumsy and bright Spilled wine torn sleeve made it right <SP>",
+  "phoneme": "<SP> en_T-UW1 en_L-EH1-F-T en_F-IY1-T en_K-L-AH1-M en_Z-IY0 en_AH0-N-D en_B-R-AY1-T en_S-P-IH1-L-D en_W-AY1-N en_T-AO1-R-N en_S-L-IY1-V en_M-EY1-D en_IH1-T en_R-AY1-T <SP>",
+  "duration": "0.120000000 0.582398000 0.587735000 0.589998000 0.592138000 0.585463000 0.592010000 0.587990000 0.584537000 0.587861000 0.589872000 0.589999000 0.580000000 0.590000000 0.589999000 0.160000000",
+  "note_pitch": "0 52 52 50 50 52 50 48 50 52 50 48 50 52 50 0",
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1",
+  "source": "runs/album/song_03010/performance_stems/vocals.flac",
+  "title": "Two Left Feet",
+  "first_bar": 13,
+  "bar_count": 4,
+  "octave": -1
+}

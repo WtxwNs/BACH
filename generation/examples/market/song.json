@@ -1,0 +1,117 @@
+{
+  "title": "Keep the Change",
+  "style": "English, funk pop, tight rhythm guitar, slap bass, warm brass accents, clear rhythmic female singing, airy soul, playful, bright bass and horn answers, crisp diction, short electric guitar chops, joyful, funk, bright bass, horn sections, airy soul, playful, crisp vocals, 114 BPM, 4/4, major key, clear pronunciation",
+  "genre": "funk",
+  "bpm": 114,
+  "tonic": "A",
+  "minor": false,
+  "sections": [
+    {
+      "label": "intro",
+      "lines": [],
+      "bars": 8,
+      "tail": 0
+    },
+    {
+      "label": "verse",
+      "lines": [
+        "Sunlight hits the old wooden stall",
+        "I wear my red flip-flops today",
+        "Two bucks in my pocket, tight and small",
+        "Flowers smell like sugar and rain",
+        "I'll sing you a tune if you give me one",
+        "My feet are sticky from the dirt"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "pre-chorus",
+      "lines": [
+        "She smiles with eyes like saucers wide",
+        "Then says, 'One more song, I’ll take the rest'"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "Keep the change!",
+        "It's sweet and warm and it makes me grin",
+        "Keep the change!",
+        "Like petals falling in the sun"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "verse",
+      "lines": [
+        "I hum a note that shakes the air",
+        "My hands tremble like a cat on glass",
+        "She laughs and says, 'You're not too late'",
+        "I sing about the ants in the soil",
+        "They march in rhythm, never stop",
+        "Now she’s asking for a third song"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "pre-chorus",
+      "lines": [
+        "She smiles with eyes like saucers wide",
+        "Then says, 'One more song, I’ll take the rest'"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "Keep the change!",
+        "It's sweet and warm and it makes me grin",
+        "Keep the change!",
+        "Like petals falling in the sun"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "interlude",
+      "lines": [],
+      "bars": 8,
+      "tail": 0
+    },
+    {
+      "label": "bridge",
+      "lines": [
+        "The wind plays drums in my hair",
+        "My shirt moves like a lazy kite",
+        "She counts my shoes with a wink",
+        "And says, 'You’ve got the whole day now'"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "Keep the change!",
+        "It's sweet and warm and it makes me grin",
+        "Keep the change!",
+        "Like petals falling in the sun"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "outro",
+      "lines": [],
+      "bars": 4,
+      "tail": 0
+    }
+  ],
+  "word_phrasing": true
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bach-score-performance"
+version = "1.0.0"
+description = "Bar-level paired ABC composition and score-conditioned performance"
+requires-python = ">=3.12"
+dependencies = [
+    "torch==2.8.0",
+    "safetensors==0.7.0",
+    "numpy>=2.3.2",
+    "cmudict==1.1.3",
+    "jieba==0.42.1",
+    "g2p-en==2.1.0",
+    "nltk==3.10.4",
+    "mido==1.3.3",
+    "soundfile>=0.13.1",
+]
+
+[project.scripts]
+bach-song = "bach.generate:main"
+
+[tool.setuptools]
+packages = ["bach", "third_party", "third_party.yue2", "yue2", "soulxsinger", "soulxsinger.models", "soulxsinger.models.modules", "soulxsinger.utils"]
+package-dir = { yue2 = "third_party/yue2/src/yue2", soulxsinger = "third_party/soulx/soulxsinger" }
+
+[tool.setuptools.package-data]
+"third_party.yue2" = ["LICENSE", "MODEL_LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+"third_party" = ["soulx/LICENSE"]
+"soulxsinger" = ["config/*.yaml", "utils/phoneme/*.json"]

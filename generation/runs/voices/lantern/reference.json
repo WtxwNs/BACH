@@ -1,0 +1,16 @@
+{
+  "time": [
+    48810.13,
+    58590.0655
+  ],
+  "note_text": "<SP> 灯 塔 以 南 风 正 起 <SP> 你 走 的 那 天 我 站 得 最 远 <SP>",
+  "phoneme": "<SP> zh_deng1 zh_ta3 zh_yi3 zh_nan2 zh_feng1 zh_zheng4 zh_qi3 <SP> zh_ni3 zh_zou3 zh_de5 zh_na4 zh_tian1 zh_wo3 zh_zhan4 zh_de2 zh_zui4 zh_yuan3 <SP>",
+  "duration": "0.120000000 0.617602000 0.614276000 0.613455000 0.616677000 0.608119000 0.612137000 0.923944000 0.306600000 0.609328000 0.602654000 0.307604000 0.616276500 0.308672500 0.305064000 0.305064000 0.614793000 0.610001000 0.307668500 0.160000000",
+  "note_pitch": "0 65 64 64 60 60 65 65 0 69 65 65 65 60 65 65 64 60 57 0",
+  "note_type": "1 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 1",
+  "source": "runs/lantern/song/performance_stems/vocals.flac",
+  "title": "灯塔以南",
+  "first_bar": 21,
+  "bar_count": 4,
+  "octave": -1
+}

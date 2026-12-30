@@ -1,0 +1,119 @@
+{
+  "title": "楼顶的海",
+  "style": "Mandarin Chinese, bright intimate indie folk pop duet feel, clear warm female lead singing in standard Mandarin, fingerpicked steel string guitar and upright piano, soft bass and brushed kit, tender conversational verses, joyful lilting melodic chorus with a radiant high harmony, a short guitar solo, voices close to the microphone, organic, 100 BPM, 4/4, G major",
+  "genre": "folk",
+  "bpm": 100,
+  "tonic": "G",
+  "minor": false,
+  "sections": [
+    {
+      "label": "intro",
+      "lines": [],
+      "bars": 8,
+      "tail": 0
+    },
+    {
+      "label": "verse",
+      "lines": [
+        "小时候我问妈妈",
+        "海离我们家有多远",
+        "她把水龙头一关",
+        "说你来抓住这一边"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "pre-chorus",
+      "lines": [
+        "我光着脚追上楼",
+        "她说小心浪要来了"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "我们在楼顶看海",
+        "抖开蓝色的床单",
+        "风一吹你一松手",
+        "浪就打在我脸上",
+        "我们在楼顶看海",
+        "一直笑到天黑下来"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "verse",
+      "lines": [
+        "后来我住在海边",
+        "接她来过一个夏天",
+        "她在沙滩站半天",
+        "说这蓝色有点眼熟"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "pre-chorus",
+      "lines": [
+        "我光着脚牵她的手",
+        "我说小心浪要来了"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "我们在楼顶看海",
+        "抖开蓝色的床单",
+        "风一吹你一松手",
+        "浪就打在我脸上",
+        "我们在楼顶看海",
+        "一直笑到天黑下来"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "interlude",
+      "lines": [],
+      "bars": 8,
+      "tail": 0
+    },
+    {
+      "label": "bridge",
+      "lines": [
+        "她弯腰去捡贝壳",
+        "我替她拎着凉鞋",
+        "那年她只上了六层楼",
+        "就把海搬到我面前"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "我们在楼顶看海",
+        "抖开蓝色的床单",
+        "风一吹你一松手",
+        "浪就打在我脸上",
+        "我们在楼顶看海",
+        "一直笑到天黑下来"
+      ],
+      "bars": 0,
+      "tail": 0
+    },
+    {
+      "label": "outro",
+      "lines": [],
+      "bars": 8,
+      "tail": 0
+    }
+  ],
+  "word_phrasing": true
+}

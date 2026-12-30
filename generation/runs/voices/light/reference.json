@@ -1,0 +1,16 @@
+{
+  "time": [
+    24959.872,
+    32549.9345
+  ],
+  "note_text": "<SP> The Last Green Light <SP> we ride through smoke <SP> sun slants gold on rusted rusted gates <SP>",
+  "phoneme": "<SP> en_DH-AH0 en_L-AE1-S-T en_G-R-IY1-N en_L-AY1-T <SP> en_W-IY1 en_R-AY1-D en_TH-R-UW1 en_S-M-OW1-K <SP> en_S-AH1-N en_S-L-AE1-N-T-S en_G-OW1-L-D en_AA1-N en_R-AH1 en_S-T-IH0-D en_G-EY1-T-S <SP>",
+  "duration": "0.120000000 0.507860000 0.252268000 0.506198000 0.253930000 0.249871500 0.503737000 0.505000500 0.251135000 0.500385000 0.504278000 0.500931000 0.504407000 0.251325500 0.251325500 0.509744000 0.503067000 0.754599500 0.160000000",
+  "note_pitch": "0 59 59 63 63 0 59 56 59 56 0 59 59 56 56 57 56 54 0",
+  "note_type": "1 2 2 2 2 1 2 2 2 2 1 2 2 2 2 2 2 2 1",
+  "source": "runs/album/song_03017/performance_stems/vocals.flac",
+  "title": "The Last Green Light",
+  "first_bar": 13,
+  "bar_count": 4,
+  "octave": -1
+}

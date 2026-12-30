@@ -1,0 +1,103 @@
+X:1
+T:
+M:4/4
+L:1/16
+Q:1/4=114
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:A
+% intro
+V: Vocal
+"A"z16|"Dmaj7"z16|"Amaj7"z16|"Bm7"z16|
+V: Ins
+z8C2E2F2A2|c4c4d4c4|G4A4G4F4|A4B2A4E2F2A2|
+V: Vocal
+"Bm7"z16|"Amaj7"z16|"Amaj7"z16|"Bm7"z16|
+V: Ins
+B8z2A2B2A2|c8z2A2G2A2|G4A4G4E4|F4z4E2F2A2F2|
+% verse
+V: Vocal
+"Amaj7"z2C4C4B,4C2|"Amaj7"z2C4C4B,2A,4|"F#m7"z2C4C4B,4A,2|"F#m7"z2C4C4B,4A,2|
+V: Ins
+Z|z12c4|Z|z12A4|
+V: Vocal
+"Bm7"z2C4C4B,4C2|"Bm7"z2C2C2B,4A,4A,2|"Bm7"z2C4B,4A,4B,2|"A"z2C4B,4C4E2|
+V: Ins
+Z|z12A4|Z|z12A2c2|
+V: Vocal
+"Amaj7"z2C4C4B,2A,2B,2|"Amaj7"z2C2C2E6F2A2|"F#m7"z2E4C4B,2A,2B,2|"F#m7"C3B,3C4z6|
+V: Ins
+Z|z12c4|Z|z12A2A2|
+% pre-chorus
+V: Vocal
+"Amaj7"C4C4C4A,4|"Amaj7"C3E3F4C4z2|"F#m7"C4E6C2B,2A,2|"Bm7"z2C4C4B,4A,2|
+V: Ins
+Z|z12G4|Z|z8A4F4|
+% chorus
+V: Vocal
+"Amaj7"G6E8z2|"Amaj7"z2E6z8|"F#m7"F4E4C3B,3A,2|"Dmaj7"z2C4C4B,2A,4|
+V: Ins
+z12A2z2|z8c8|Z|z12C4|
+V: Vocal
+"Amaj7"B,6C8z2|"Amaj7"z2E6z8|"Bm7"F4E4C3B,3A,2|"Dmaj7"C3D3C8z2|
+V: Ins
+A8z2A2A2z2|z8C8|Z|z12A4|
+% verse
+V: Vocal
+"Amaj7"z2C4C4B,4C2|"Amaj7"z2C4C4B,2A,4|"F#m7"z2C4C4B,2A,2B,2|"F#m7"z2C4C4B,4A,2|
+V: Ins
+Z|z12c4|Z|z12A4|
+V: Vocal
+"Bm7"z2C4C4B,4C2|"Bm7"z2C2C2B,4A,4z2|"Bm7"z2C4C4B,2A,2B,2|"A"z2C4B,4C4E2|
+V: Ins
+Z|z12A4|Z|z12A2A2|
+V: Vocal
+"Amaj7"z2C4C4B,2A,2B,2|"Amaj7"z2C4C4E4z2|"F#m7"z2E4C4B,2A,4|"F#m7"C3B,3C4C4z2|
+V: Ins
+Z|z12c4|Z|z12A2A2|
+% pre-chorus
+V: Vocal
+"Amaj7"C4C4C4A,4|"Amaj7"C3E3F4C4z2|"F#m7"C4E6C2B,2A,2|"Bm7"z2C4C4B,4A,2|
+V: Ins
+Z|z12G4|Z|z8A4F4|
+% chorus
+V: Vocal
+"Amaj7"G6E8z2|"Amaj7"z2E6z8|"F#m7"F4E4C3B,3A,2|"Dmaj7"z2C4C4B,2A,4|
+V: Ins
+z12A2z2|z8c8|Z|z12C4|
+V: Vocal
+"Amaj7"B,6C8z2|"Amaj7"z2E6z8|"Bm7"F4E4C3B,3A,2|"Dmaj7"C3D3C8z2|
+V: Ins
+A8z2A2A2z2|z8C8|Z|z12A4|
+% interlude
+V: Vocal
+"Amaj7"z16|"Amaj7"z16|"F#m7"z16|"Bm7"z16|
+V: Ins
+G4E2F2E4C2E2|G4E2F4E2B,2A,2|C4E2F4E2F2E2|F4E2F4E2C2A,2|
+V: Vocal
+"Dmaj7"z16|"Amaj7"z16|"Bm7"z16|"Amaj7"z16|
+V: Ins
+C4z8E2F2|G4F2E4C2B,2A,2|C4E2F4E2F2A2|G4E2C4E2C2A,2|
+% bridge
+V: Vocal
+"Dmaj7"C6C4C4B,2|"Amaj7"C3E3C4z6|"Bm7"B,8C4B,2A,2|"A"z2C4E4C4E2|
+V: Ins
+A8z8|z12C4|Z|z8A4A4|
+V: Vocal
+"Dmaj7"C4C4C4A,4|"Amaj7"C3E3C4z6|"Bm7"B,4C4B,4A,4|"A"C3E3E4C4z2|
+V: Ins
+A8A8|z12E4|Z|z12A4|
+% chorus
+V: Vocal
+"Amaj7"G6E8z2|"Amaj7"z2E6z8|"F#m7"F4E4C3B,3A,2|"Dmaj7"z2C4C4B,2A,4|
+V: Ins
+z12A2z2|z8c8|Z|z12C4|
+V: Vocal
+"Amaj7"B,6C8z2|"Amaj7"z2E6z8|"Bm7"F4E4C3B,3A,2|"Dmaj7"C3D3C8z2|
+V: Ins
+A8z2A2A2z2|z8C8|Z|z12A4|
+% outro
+V: Vocal
+"Amaj7"z16|"Amaj7"z16|"Bm7"z16|"Amaj7"z16|
+V: Ins
+G4E4C2E4F2|G4E4C2E2F2E2|F4A4E2C2E2F2|C4z12|

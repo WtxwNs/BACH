@@ -1,0 +1,14 @@
+.work/
+.venv/
+.venv-cuda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/models/
+runs/
+results/
+.env
+*.egg-info/
+build/
+dist/

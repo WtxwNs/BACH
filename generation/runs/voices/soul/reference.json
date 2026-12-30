@@ -1,0 +1,16 @@
+{
+  "time": [
+    31917.86,
+    41322.01
+  ],
+  "note_text": "<SP> after after the <SP> Applause Applause <SP> the silence silence hums <SP> in the hall <SP>",
+  "phoneme": "<SP> en_AE1-F en_T-ER0 en_DH-AH0 <SP> en_AH0 en_P-L-AO1-Z <SP> en_DH-AH0 en_S-AY1 en_L-AH0-N-S en_HH-AH1-M-Z <SP> en_IH0-N en_DH-AH0 en_HH-AO1-L <SP>",
+  "duration": "0.120000000 0.654280000 0.972925000 0.327203000 0.323866000 0.981600000 0.644531000 0.657607000 0.645722000 0.651079000 0.648922000 0.654406000 0.327266500 0.652796500 0.325530000 0.656416000 0.160000000",
+  "note_pitch": "0 53 51 48 0 48 48 0 53 51 53 51 0 48 46 44 0",
+  "note_type": "1 2 2 2 1 2 2 1 2 2 2 2 1 2 2 2 1",
+  "source": "runs/album/song_03007/recital_stems/vocals.flac",
+  "title": "After the Applause",
+  "first_bar": 13,
+  "bar_count": 4,
+  "octave": -1
+}

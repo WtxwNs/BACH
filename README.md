@@ -24,7 +24,7 @@
         | <a href="https://openaitx.github.io/view.html?user=WtxwNs&project=BACH&lang=tr">Türkçe</a>
         | <a href="https://openaitx.github.io/view.html?user=WtxwNs&project=BACH&lang=vi">Tiếng Việt</a>
         | <a href="https://openaitx.github.io/view.html?user=WtxwNs&project=BACH&lang=id">Bahasa Indonesia</a>
-        | <a href="https://openaitx.github.io/view.html?user=WtxwNs&project=BACH&lang=as">অসমীয়া</
+        | <a href="https://openaitx.github.io/view.html?user=WtxwNs&project=BACH&lang=as">অসমীয়া</a>
       </div>
     </div>
   </details>
@@ -43,43 +43,44 @@
   <a href="https://arxiv.org/abs/2508.01394">
     <img src="https://img.shields.io/badge/arXiv-2508.01394-b31b1b.svg" alt="arXiv"/>
   </a>
-  <a href="https://github.com/WtxwNs/BACH/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/WtxwNs/BACH" alt="License"/>
-  </a>
   <img src="https://img.shields.io/github/repo-size/WtxwNs/BACH" alt="Repo Size"/>
   <img src="https://img.shields.io/github/stars/WtxwNs/BACH?style=social" alt="Stars"/>
 </p>
 
-&gt; *"Via Score to Performance: Efficient Human-Controllable Long Song Generation with Bar-Level Symbolic Notation"*  
-&gt; ICASSP 2026 Submission – **Accepted**
+> *Via Score to Performance: Efficient Human-Controllable Long Song Generation with Bar-Level Symbolic Notation*
+>
+> ICASSP 2026 · [Paper](https://arxiv.org/abs/2508.01394) · [DOI](https://doi.org/10.1109/ICASSP55912.2026.11463956)
 
 ---
 
-## 🎼 One-sentence Summary  
-BACH is the first **human-editable**, **bar-level** symbolic song generator:  
-LLM writes lyrics → Transformer emits ABC score → off-the-shelf renderers give **minutes-long, Suno-level** music.  
-**1 B params**, **minute-level** inference, **SOTA open-source**.
+## Compose and perform a song
+
+[Generation guide](generation/README.md) · [Model weights](https://huggingface.co/WtxwNs/BACH) · [Source](generation/bach) · [Download 41 songs and scores](https://github.com/WtxwNs/BACH/releases/download/score-v1.0/BACH-songs.zip)
+
+BACH turns sectioned lyrics into a vocal melody and an instrumental part, one measure at a time. Edit the ABC score, export MIDI or render the parts separately. The [generation directory](generation/) contains a working reproduction of the method with newly trained 958M-parameter checkpoints.
+
+| Song | Separate tracks mixed | YuE2 performance | Editable score |
+| --- | --- | --- | --- |
+| 楼顶的海 | [Listen](generation/examples/rooftop/studio.mp3) | [Listen](generation/examples/rooftop/yue2.mp3) | [ABC](generation/examples/rooftop/score.abc) · [MIDI](generation/examples/rooftop/score.mid) |
+| Keep the Change | [Listen](generation/examples/market/studio.mp3) | [Listen](generation/examples/market/yue2.mp3) | [ABC](generation/examples/market/score.abc) · [MIDI](generation/examples/market/score.mid) |
+| 借我一把吉他 | [Listen](generation/examples/win_fast/studio.mp3) | — | [ABC](generation/examples/win_fast/score.abc) · [MIDI](generation/examples/win_fast/score.mid) |
+
+The vocal synthesizer for the separate-track examples is SoulX-Singer. FluidSynth plays the arranged MIDI accompaniment. For the alternate performances, YuE2 receives the same completed ABC. The audio samples and run times in this release come from these newly trained checkpoints. The original paper used its own training corpus and VOCALOID.
 
 ---
 
-## 📦 What is inside this repo (preview release)
+## Repository
 | Path | Description |
 |------|-------------|
-| `README.md` | This file |
-| `code/` | inference code |
-| `example.mp3` | an example song |
-| `fig/` | Architecture figure |
+| [generation/](generation/) | Lyrics, training, score generation, rendering and editing |
+| [generation/examples/](generation/examples/) | Complete songs, MIDI, ABC, timestamps and decoding records |
+| [code/](code/) | Earlier codec-based utilities |
+| [example.mp3](example.mp3) | Original example song |
+| [fig/](fig/) | Architecture figures |
 
 ---
 
-## 🏗️ Model Architecture (one glance)
-
-User prompt
-Qwen3 — lyrics & style tags
-BACH-1B Decoder-Only Transformer
-ABC score (Dual-NTP + Chain-of-Score)
-ABC → MIDI → FluidSynth + VOCALOID
-Stereo mix
+## Score model
 
 
 | Component | Key idea |
@@ -90,12 +91,9 @@ Stereo mix
 
 ---
 
-## 🧪 Using this preview release
+## Earlier codec utilities
 
-This checkout contains partial inference, preprocessing, and evaluation
-utilities. It is **not a complete, CPU-ready BACH generation pipeline**.
-The previously shown `bach/generate.py` entry point and root
-`requirements.txt` are not present.
+The tools under `code/` have separate dependencies and tests. To generate songs with the score model, follow the [generation guide](generation/README.md).
 
 ```bash
 git clone https://github.com/WtxwNs/BACH.git
@@ -112,13 +110,10 @@ The helper/CLI/shell tests use the standard library. Installing NumPy
 also enables array-based stage-two and pitch-chunk regression tests;
 those tests are skipped when NumPy is unavailable.
 
-The inference dependency list is `code/requirements.txt`. Installing it
-alone is insufficient for end-to-end generation: the referenced
-`xcodec_mini_infer` modules and codec/decoder assets are not included.
-The fine-tuning scripts also reference missing `scripts/train_lora.py`
-and `core/tokenizer` components. Model execution, training, and audio
-rendering require those assets and a compatible environment; no missing
-weights, source, or datasets are supplied by this maintenance update.
+The earlier inference utilities use `code/requirements.txt` and require
+separate `xcodec_mini_infer` modules and codec assets. Their fine-tuning
+scripts depend on external `scripts/train_lora.py` and `core/tokenizer`
+components.
 
 Use only trusted model assets. Inference accepts the supported
 `SoundStream` generator and loads tensor checkpoints with PyTorch's
@@ -130,17 +125,8 @@ directories; inspect its options with
 `python code/evals/pitch_range/main.py --help`. Actual pitch extraction
 still needs librosa, RMVPE, and its model checkpoint.
 
-##  🎧 Listen now
-example.mp3 is ready for you, it's a whole song. You can compare it with Suno🙂
-
-## Full release upon related paper acceptance
-- Complete training set (ABC + lyrics + structure labels)
-- BACH-1B weights (Transformers format)
-- Training scripts (multiphase + multitask + ICL)
-- Complete Code
-
 ## 📎 Citation
-Paper is released on Arxiv and IEEE Xplore, 
+
 ```bibtex
 @INPROCEEDINGS{11463956,
   author={Wang, Tongxi and Yu, Yang and Wang, Qing and Qian, Junlang},
@@ -150,6 +136,6 @@ Paper is released on Arxiv and IEEE Xplore,
   volume={},
   number={},
   pages={4856-4860},
-  doi={10.1109/ICASSP55912.2026.11463956}}
-
+  doi={10.1109/ICASSP55912.2026.11463956}
 }
+```

@@ -1,0 +1,59 @@
+{
+  "title": "Two Stops Past",
+  "style": "English, upbeat danceable funk pop, tight syncopated clean guitar, melodic bass groove, crisp kick and snare, electric piano, brass stabs, bright playful female lead, conversational verses, catchy rhythmic chorus with call and response backing vocals, short instrumental break, 112 BPM, 4/4, A minor, punchy clean mix",
+  "genre": "funk",
+  "bpm": 112,
+  "tonic": "C",
+  "minor": true,
+  "sections": [
+    {"label": "intro", "bars": 4},
+    {"label": "verse", "lines": [
+      "My coffee left a ring on your book",
+      "You drew a little planet inside",
+      "I tried to give my paper a look",
+      "But you were on the funny side",
+      "The driver called out my street twice",
+      "I didn't even lift my eyes"
+    ]},
+    {"label": "chorus", "lines": [
+      "Two stops past, two stops past",
+      "How did this old bus get so fast",
+      "One more block, one more laugh",
+      "Take the long way on my behalf",
+      "I missed my turn, you missed yours too",
+      "Two stops past and I'm into you"
+    ]},
+    {"label": "interlude", "bars": 4},
+    {"label": "verse", "lines": [
+      "You showed me where you used to skate",
+      "I showed you where I broke my arm",
+      "We both agreed to call in late",
+      "And pulled the cord like an alarm",
+      "The driver said with half a grin",
+      "Tomorrow should I let you in"
+    ]},
+    {"label": "chorus", "lines": [
+      "Two stops past, two stops past",
+      "How did this old bus get so fast",
+      "One more block, one more laugh",
+      "Take the long way on my behalf",
+      "I missed my turn, you missed yours too",
+      "Two stops past and I'm into you"
+    ]},
+    {"label": "bridge", "lines": [
+      "One ticket in my pocket",
+      "One number on my hand",
+      "One circle on a paperback",
+      "And a change of plans"
+    ]},
+    {"label": "chorus", "lines": [
+      "Two stops past, two stops past",
+      "How did this old bus get so fast",
+      "One more block, one more laugh",
+      "Take the long way on my behalf",
+      "I missed my turn, you missed yours too",
+      "Two stops past and I'm into you"
+    ]},
+    {"label": "outro", "bars": 4}
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "language": "Mandarin",
+    "title": "再绕一圈吧",
+    "prompt": "写我爸开车送我去火车站，第一次离家时，明明早到了他却一直在广场绕圈。车里的老收音机忽然播出我小时候学会唱的歌，爸爸故意唱错，把我逗笑。副歌是我的一句请求，第一句是再绕一圈吧，接下来是我还来得及，最后一句要像在和爸爸说话。第二段从我成为司机接爸爸回家写起。让两段互相呼应，保留车窗、雨刷或安全带的小细节，每行五到九个汉字，请用平实口语。",
+    "genre": "pop",
+    "bpm": 102,
+    "tonic": "G",
+    "minor": false,
+    "singer": "warm expressive female lead, intimate Mandarin diction, bright melodic chorus and airy layered harmonies"
+  },
+  {
+    "language": "English",
+    "title": "Five More Minutes of July",
+    "prompt": "Write a joyous bittersweet song about being seventeen, folding up the last deck chairs at the end of a summer job by a lake. Tomorrow we turn in our keys and go our separate ways. We put the music back on and dance on the dock. Title line opens and closes the chorus. Give the chorus a simple vowel rhyme. Let the bridge be two short lines of conversation followed by two images. Use concrete details and short familiar words that a crowd can sing. Keep each line under eleven syllables.",
+    "genre": "rock",
+    "bpm": 120,
+    "tonic": "A",
+    "minor": false,
+    "singer": "clear bright female lead, driving drums, chiming guitars, warm bass, wide harmonies in a soaring sing-along chorus"
+  }
+]

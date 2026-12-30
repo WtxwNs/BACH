@@ -1,0 +1,16 @@
+{
+  "time": [
+    21911.134,
+    28415.0645
+  ],
+  "note_text": "<SP> kite in <SP> the dust <SP> we pulled it up with bare hands <SP>",
+  "phoneme": "<SP> en_K-AY1-T en_IH0-N <SP> en_DH-AH0 en_D-AH1-S-T <SP> en_W-IY1 en_P-UH1-L-D en_IH1-T en_AH1-P en_W-IH1-DH en_B-EH1-R en_HH-AE1-N-D-Z <SP>",
+  "duration": "0.120000000 0.443930000 0.674808000 0.218995000 0.665668000 0.443325000 0.670941500 0.442331000 0.443867500 0.443866000 0.223272000 0.437862000 0.447862000 0.667202500 0.160000000",
+  "note_pitch": "0 57 59 0 59 62 0 59 59 54 54 54 52 54 0",
+  "note_type": "1 2 2 1 2 2 1 2 2 2 2 2 2 2 1",
+  "source": "runs/album/song_02246/performance_stems/vocals.flac",
+  "title": "Kite in the dust",
+  "first_bar": 13,
+  "bar_count": 4,
+  "octave": -1
+}

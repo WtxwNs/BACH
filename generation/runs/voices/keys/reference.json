@@ -1,0 +1,16 @@
+{
+  "time": [
+    36055.337,
+    48299.999
+  ],
+  "note_text": "<SP> Oh late night keys playing playing through the rain Oh late night keys breaking breaking up the pain <SP>",
+  "phoneme": "<SP> en_OW1 en_L-EY1-T en_N-AY1-T en_K-IY1-Z en_P-L-EY1 en_IH0-NG en_TH-R-UW1 en_DH-AH0 en_R-EY1-N en_OW1 en_L-EY1-T en_N-AY1-T en_K-IY1-Z en_B-R-EY1 en_K-IH0-NG en_AH1-P en_DH-AH0 en_P-EY1-N <SP>",
+  "duration": "0.120000000 0.746929000 0.740131000 0.745466000 0.754275000 0.745594000 0.742269000 0.376197500 0.750000000 0.373802500 0.747731000 0.754405000 0.745595000 0.742268000 0.752268000 0.745595000 0.754405000 0.373865500 0.373865500 0.160000000",
+  "note_pitch": "0 55 58 58 60 55 58 58 60 55 55 58 60 58 60 58 55 58 60 0",
+  "note_type": "1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1",
+  "source": "runs/album/song_02228/performance_stems/vocals.flac",
+  "title": "Late Night Keys",
+  "first_bar": 13,
+  "bar_count": 4,
+  "octave": -1
+}

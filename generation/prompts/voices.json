@@ -1,0 +1,5 @@
+[
+  {"source":"runs/concert/song_02","id":"ticket","singer":"男声独唱，普通话，成年男中音，清晰咬字，温暖低沉","language":"Mandarin Chinese","tone":"solo male baritone, natural clear Mandarin pronunciation, warm low male voice"},
+  {"source":"runs/album/song_03121","id":"summer","singer":"普通话男声清唱，明亮自然，吐字清晰","language":"Mandarin Chinese","tone":"youthful clear male pop singer, native Mandarin, bright and sincere"},
+  {"source":"runs/concert/song_03","id":"chair","singer":"English","language":"English","tone":"one intimate female country vocalist, clear natural words, warm chest voice"}
+]

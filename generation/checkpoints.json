@@ -1,0 +1,56 @@
+{
+  "model.safetensors": {
+    "stage": "phrases",
+    "parameters": 958056960,
+    "tensors": 241,
+    "bytes": 1916138040,
+    "sha256": "dcd03cb436f765656099a766d5f98a7eec7db3ead9d47310ef423e2cbf17756a",
+    "epoch": 4,
+    "step": 755
+  },
+  "stages/multilingual.safetensors": {
+    "stage": "multilingual",
+    "parameters": 958056960,
+    "tensors": 241,
+    "bytes": 1916138048,
+    "sha256": "abaf46759c4a1c8740bf26e2ea2d48d154baf051f94ff20530ef76e84b27bb63",
+    "epoch": 3,
+    "step": 417
+  },
+  "stages/duet.safetensors": {
+    "stage": "duet",
+    "parameters": 958056960,
+    "tensors": 241,
+    "bytes": 1916138040,
+    "sha256": "9e5cf6260a9fc437042b3207f30d2043800616822abb6ce21d28bce42e2c53f3",
+    "epoch": 4,
+    "step": 468
+  },
+  "stages/lyrics.safetensors": {
+    "stage": "lyrics",
+    "parameters": 958056960,
+    "tensors": 241,
+    "bytes": 1916138040,
+    "sha256": "d97de95277255944ff5ef1b1a56a7d041622759d58d71dabd17c46925cb540d4",
+    "epoch": 8,
+    "step": 288
+  },
+  "stages/pretrain-02.safetensors": {
+    "stage": "pretrain-02",
+    "parameters": 958056960,
+    "tensors": 241,
+    "bytes": 1916138048,
+    "sha256": "0d28da8208ad5c5511e38dab6df24b289163e88d54b16138eb46bf5f0f0d6031",
+    "epoch": 2,
+    "step": 5676
+  },
+  "stages/pretrain-01.safetensors": {
+    "stage": "pretrain-01",
+    "parameters": 958056960,
+    "tensors": 241,
+    "bytes": 1916138048,
+    "sha256": "cde37f7cc88294f7dd395926819c10950a2d43249fe789ec73539d8c0c54c4bd",
+    "epoch": 1,
+    "step": 2838
+  }
+}
