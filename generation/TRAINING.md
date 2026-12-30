@@ -1,5 +1,9 @@
 # Training the BACH score generator
 
+[BACH home](../README.md) · [中文入门](../README.zh-CN.md) · [Choose a checkpoint](README.md#checkpoints) · [Hugging Face](https://huggingface.co/WtxwNs/BACH)
+
+[Prepare training data](#prepare-training-data) · [English and Mandarin lyrics](#english-and-mandarin-lyrics) · [Additional Mandarin songs](#additional-mandarin-songs) · [Long songs](#long-songs) · [Train and export](#train-and-export)
+
 The [generation guide](README.md) explains how to use the released checkpoints directly. To train a new model, start in `BACH/generation` with Python 3.12, CUDA PyTorch 2.8 and `aria2c` available. The batch sizes below are for an A800 with 80 GB of memory. Use a fresh output directory for each step.
 
 The measure decoder has 32 layers, 24 attention heads and a hidden size of 1,536. A three-layer character decoder with a hidden size of 384 produces the two streams within a patch. It predicts each accompaniment character and conditions the corresponding vocal character on it. Patches contain up to 16 characters per stream. Empty patches keep the two parts together when a measure requires more characters on one staff.
